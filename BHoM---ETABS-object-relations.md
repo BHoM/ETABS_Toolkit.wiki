@@ -5,7 +5,7 @@ The following outlines what BHoM type that corresponds to each of the Robot type
 |BHoM type | Etabs type | Notes | Implementation |
 |:-----------|:----------|:---------|:---|
 | Bar  |   | | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| Node |   | | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li> ] Delete </li></ul>  | 
+| Node |   | | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li> [ ] Delete </li></ul>  | 
 | FeMesh | _NotSupported_ |  | <ul><li>[ ] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | RigidLink |    |  | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | PanelPlanar |   | | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
