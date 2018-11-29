@@ -4,7 +4,7 @@ The following outlines what BHoM type that corresponds to each of the ETABS type
 
 |BHoM type | Etabs type | Notes | Implementation |
 |:-----------|:----------|:---------|:---|
-| Bar  | Frame:<br>Beam</br><br>Brace</br><br>Column</br>  | | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| Bar  | Frame:<br>    Beam</br><br>    Brace</br><br>    Column</br>  | | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | Node |   | | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li> [ ] Delete </li></ul>  | 
 | FeMesh | _NotSupported_ |  | <ul><li>[ ] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | RigidLink |    |  | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
