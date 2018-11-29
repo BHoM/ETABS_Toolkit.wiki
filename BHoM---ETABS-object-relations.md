@@ -32,7 +32,7 @@ The following outlines what BHoM type that corresponds to each of the ETABS type
 
 #### Steel profiles
 
-If a matching Standard section can't be found the following parametric section will get created. Not that some properties such as
+If a matching Standard section can't be found the following parametric section will be created. Note that some properties such as:
 - Corner, toe and fillet radii
 - Weld size
 
@@ -57,7 +57,7 @@ will be lost when creating these parametric sections.
 
 #### Concrete profiles
 
-The following concrete profiles are supported in robot.... _To be written_
+The following concrete profiles are supported in ETABS.... _To be written_
 
 ## Loading
 
