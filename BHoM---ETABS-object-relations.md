@@ -1,10 +1,10 @@
-The following outlines what BHoM type that corresponds to each of the Robot types supported
+The following outlines what BHoM type that corresponds to each of the ETABS types supported
 
 ## Elements
 
 |BHoM type | Etabs type | Notes | Implementation |
 |:-----------|:----------|:---------|:---|
-| Bar  |   | | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| Bar  | <li>Frame:</li><li> Beam</li><li> Brace</li><li> Column</li>  | | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | Node |   | | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li> [ ] Delete </li></ul>  | 
 | FeMesh | _NotSupported_ |  | <ul><li>[ ] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | RigidLink |    |  | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
