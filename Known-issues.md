@@ -31,3 +31,11 @@ Missing properties:
 
 ### Material
 - All materials is returned as Steel with changed material data
+
+### FEMesh 
+_Not supported_
+
+### Panel Planar
+Missing properties:
+- Name
+- PanelType (Always returned as 'Slab') 
