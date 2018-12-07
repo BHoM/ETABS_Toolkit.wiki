@@ -10,7 +10,7 @@ For general issues identified and planned to be fixed see [the issue page](https
 - Tags doesn't work in FilterQuery on pulls.
 
 ### Bar
-Bar end nodes sometimes switches position.  
+- Bar end nodes sometimes switches position.  
 Missing Properties:
 - Name
 - OrientationAngle (always returns 0)
