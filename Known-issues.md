@@ -3,7 +3,7 @@ For general issues identified and planned to be fixed see [the issue page](https
 
 There are some known limitations with the ETABS object model that might make some information get lost when pushing to the software. The known limitations are outlined below.
 
-It is important that all unique section properties, materials, constraints and releases have a unique name assigned in order to be able to push the objects to ETABS. 
+It is important that **all unique** section properties, materials, constraints and releases have a **unique name** assigned in order to be able to push the objects to ETABS. 
 
 ### Node
 Missing properties:
