@@ -57,6 +57,10 @@ Limitations:
 - Translation and Rotation (X, Y, Z) DOF type is set to 'Free' or 'Fixed' only. All other constraints ('Spring', 'Damped' etc.) will all be set to 'Free' with 0 stiffness. If no constraint is set when pushing objects it will also be set to 'Free'.
 - Nodes that are pushed will get a fix constraint if their position is on the base plane (Z = 0). This is a ETABS feature.
 
+### Bar Releases
+Missing Properties:
+- Name (Name of bar release and name of start/end-releases)  
+
 ### Rigid Links
 Missing properties: 
 - XXtoYY, XXtoZZ, YYtoXX, YYtoZZ, ZZtoXX, ZZtoYY
