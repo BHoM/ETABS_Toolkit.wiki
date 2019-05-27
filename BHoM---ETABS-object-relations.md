@@ -6,7 +6,7 @@ The following outlines what BHoM type that corresponds to each of the ETABS type
 |:-----------|:----------|:---------|:---|
 | Bar         | Frame:<ul><li> Beam </li><li> Brace</li><li> Column</li></ul>  | | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | Node        | Node            |  | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li> [ ] Delete </li></ul>  | 
-| FeMesh      | _Not Implemented_ |  | <ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| FeMesh      | AreaElement |  | <ul><li>[ ] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | RigidLink   | Link            |  | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | PanelPlanar | Floor<br>Wall</br>| | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | Diaphragm (ETABS_oM) | Diaphragm</br>| | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
