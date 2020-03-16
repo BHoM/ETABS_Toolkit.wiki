@@ -1,4 +1,4 @@
-The Robot_Toolkit contains methods for Pushing and pulling various BHoM Objects to CSI ETABS. The toolkit is built and tested for ETABS 2016.0.2.
+The ETABS_Toolkit contains methods for Pushing and pulling various BHoM Objects to CSI ETABS. The toolkit is built and tested for ETABS 2016.0.2. and 2017
 
 ## General information
 
