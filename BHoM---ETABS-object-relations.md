@@ -11,10 +11,10 @@ The following outlines what BHoM type that corresponds to each of the ETABS type
 |BHoM type | Etabs type | Notes | Implementation |
 |:-----------|:----------|:---------|:---|
 | Bar         | Frame:<ul><li> Beam </li><li> Brace</li><li> Column</li></ul>  | | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| Node        | Node            |  | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li> [ ] Delete </li></ul>  | 
+| Node        | Joint Object|  | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li> [ ] Delete </li></ul>  | 
 | FeMesh      | AreaElement |  | <ul><li>[ ] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | RigidLink   | Link            |  | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| PanelPlanar | Floor<br>Wall</br>| | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| Panel | Floor<br>Wall</br>| | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | Diaphragm (ETABS_oM) | Diaphragm</br>| | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 
 
@@ -22,10 +22,10 @@ The following outlines what BHoM type that corresponds to each of the ETABS type
 
 |BHoM type | Etabs type | Notes | Implementation |
 |:-----------|:----------|:---------|:---|
-| Material | Material | Steel and Concrete only. |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| Material | Material | ETABS does not support all types of material (Timber), materials of those types will be created as `NoDesign` and read as either `GenericIsotropicMaterial` or `GenericOrthotropicMaterial` |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | SteelSection | Frame Property | see [Section Properties](#Section-Properties) for more details | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | ConcreteSection | Frame Property | see [Section Properties](#Section-Properties) for more details |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| ExplicitSection | General | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| ExplicitSection | General Frame Section Property | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | CableSection | _Not Implemented_ |  |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | CompositeSection | _Not Implemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | ConstantThickness | <ul><li>Wall (specified)</li><li> Slab</li></ul> | | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
