@@ -1,5 +1,11 @@
 The following outlines what BHoM type that corresponds to each of the ETABS types supported
 
+- [Elements](#elements)
+- [Properties](#properties)
+- [Section Properties](#section-properties)
+- [Loading](#loading)
+- [Results](#results)
+
 ## Elements
 
 |BHoM type | Etabs type | Notes | Implementation |
