@@ -25,6 +25,9 @@ The following outlines what BHoM type that corresponds to each of the ETABS type
 | Material | Material | ETABS does not support all types of material (Timber), materials of those types will be created as `NoDesign` and read as either `GenericIsotropicMaterial` or `GenericOrthotropicMaterial` |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | SteelSection | Frame Property | see [Section Properties](#Section-Properties) for more details | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | ConcreteSection | Frame Property | see [Section Properties](#Section-Properties) for more details |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| AluminiumSection | Frame Property | see [Section Properties](#Section-Properties) for more details |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| TimberSection | Frame Property | see [Section Properties](#Section-Properties) for more details |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| GenericSection | Frame Property | see [Section Properties](#Section-Properties) for more details |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | ExplicitSection | General Frame Section Property | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | CableSection | _Not Implemented_ |  |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | CompositeSection | _Not Implemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
@@ -35,6 +38,8 @@ The following outlines what BHoM type that corresponds to each of the ETABS type
 | LinkConstraint | Link Property | Linear only | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 
 ### Section Properties
+
+The following profiles are used for all `IGeometricalSection`s. When read out, the appropriate section type will be assigned, depending on material type.
 
 If a matching Standard section can't be found the following parametric section will be created. Note that some properties such as:
 - Corner, toe and fillet radii
@@ -53,7 +58,7 @@ will be lost when creating these parametric sections.
 | FreeFormProfile                 | _Not Implemented_ |   |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | GeneralisedFabricatedBoxProfile | _Not Implemented_ |   |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |
 | ISectionProfile| I-Section   |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| KiteProfile                     | _Not Implemented_ |   |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| KiteProfile                     | _Not Supported_ |   |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | RectangleProfile | Rectangle |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  |  
 | TSectionProfile  | <ul><li>Tee</li><li>Steel Tee</li><li>Concrete Tee</li></ul> |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | TubeProfile      | Pipe      |   |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
