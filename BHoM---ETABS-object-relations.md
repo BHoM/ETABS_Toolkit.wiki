@@ -69,8 +69,8 @@ will be lost when creating these parametric sections.
 
 |BHoM Type | Etabs  Type | Notes | Implementation |
 |:---------|:------------|:------|:---------------|
-| Loadcase           | Load Case |  | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| LoadCombination    | Load Combination |  | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| Loadcase           | Load Pattern | Loadcase name must be unique. Can not share name with another Loadcase. | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| LoadCombination    | Load Combination | LoadCombination name must be unique. Can not share name with another LoadCombination. | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | GravityLoad        | Self Weight Multiplier | Self Weight Multiplier is applied to all objects per load case. | <ul><li>[x] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | PointLoad         | Joint Load |         | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | PointDisplacement  | _Not Implemented_ |   | <ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
