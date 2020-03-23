@@ -84,12 +84,15 @@ will be lost when creating these parametric sections.
 
 |BHoM Type | Etabs  Type | Default Axis |Notes | Implementation |
 |:-----------|:----------|:---------|:---|:---|
-| NodeReaction     |   | Global | | <ul><li>[x] Read </li></ul>  | 
-| NodeDisplacement |   | Global | | <ul><li>[x] Read </li></ul>  | 
-| BarForce         |   | Local  | | <ul><li>[x] Read </li></ul>  | 
+| NodeReaction     | Support/Spring Reactions  | Global | | <ul><li>[x] Read </li></ul>  | 
+| NodeDisplacement | Joint displacement | Global | | <ul><li>[x] Read </li></ul>  | 
+| BarForce         | Frame force  | Local  | | <ul><li>[x] Read </li></ul>  | 
 | BarDeformation   | _Not Implemented_ | - | | <ul><li>[ ] Read </li></ul>  | 
+| BarDisplacement   | Joint displacement | Global | Displacements extracted on all calculation nodes along the bar. No control over number of points extracted during load read. | <ul><li>[x] Read </li></ul>  | 
 | BarStress        | _Not Implemented_ | - | | <ul><li>[ ] Read </li></ul>  | 
 | BarStrain        | _Not Implemented_ | - | | <ul><li>[ ] Read </li></ul>  | 
-| MeshForce        |   | Local  | | <ul><li>[x] Read </li></ul>  | 
-| GlobalReactions  | _Not Implemented_ | - | | <ul><li>[ ] Read </li></ul>  | 
-| ModalDynamics    | _Not Implemented_ | - | | <ul><li>[ ] Read </li></ul>  | 
+| MeshForce        | Shell force | Local  | | <ul><li>[x] Read </li></ul>  | 
+| MeshDisplacement | Joint displacement | Global  | | <ul><li>[x] Read </li></ul>  | 
+| MeshStress        | Shell stress | Local  | Results in top and bottom layers always returned. No control over result layer is currently possible. | <ul><li>[x] Read </li></ul>  | 
+| GlobalReactions  | Base reactions | Global | | <ul><li>[x] Read </li></ul>  | 
+| ModalDynamics    | Modal participating mass ratios | Global | | <ul><li>[x] Read </li></ul>  | 
