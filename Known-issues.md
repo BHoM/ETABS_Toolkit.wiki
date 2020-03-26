@@ -38,11 +38,18 @@ If any numerical analytical value of the material is out of bounds of what ETABS
 - PoissonsRatio
 - ThermalExpansionCoeff
 
+Missing properties:
+- DampingRatio
+
 Design properties are no pushed across. These are:
+
 **Steel**
+
 - YeildStress
 - UltimateStress
+
 **Concrete**
+
 - CubeStrength
 - CylinderStrength
 
