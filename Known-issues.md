@@ -21,11 +21,14 @@ Limitation:
 - _**The end nodes sometimes switches position**_ This is handled for all properties except sections which can't be mirrored in ETABSs API. The Bars with the orientation they have in ETABS is returned by the Push.
 
 ### Panel
+Vertical or close to vertical Panels in ETABS will come in as walls. Walls in ETABS are limited to four linear edges and can not contain any openings. Be sure to split up your wall panels accordingly before trying to push them!
+
 Missing properties:
 - Name
 
+
 ### FEMesh 
-_Not supported_
+There is currently not possible to add meshes to ETABS through the API. Pushing of 2D-elements is limited to Panels.
 
 ### Material
 Note that ETABS_Toolkit will try to use pre-existing materials if name of the assigned material matches the name of a material in ETABS. 
