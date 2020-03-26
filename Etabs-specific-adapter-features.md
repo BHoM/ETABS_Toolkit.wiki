@@ -1,3 +1,15 @@
+## Properties in Etabs
+
+Any property type object will use its name as its identifier in ETABS. Therefore it is important that all properties being pushed has a name defined, and that this is unique.
+
+Property objects include:
+- SectionProperties
+- SurfaceProperties
+- Materials
+- Supports
+- BarReleases
+- LinkConstraints
+
 ## EtabsSettings
 
 - ReplaceLoads - Toggles whether any existing load on an object for a specific load pattern should be replaced when a new load for that object and load pattern is pushed.
