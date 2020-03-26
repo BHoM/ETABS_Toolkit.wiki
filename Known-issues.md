@@ -20,7 +20,7 @@ Missing Properties:
 Limitation:  
 - _**The end nodes sometimes switches position**_ This is handled for all properties except sections which can't be mirrored in ETABSs API. The Bars with the orientation they have in ETABS is returned by the Push.
 
-### Panel Planar
+### Panel
 Missing properties:
 - Name
 
