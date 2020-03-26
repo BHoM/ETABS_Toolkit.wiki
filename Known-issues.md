@@ -33,11 +33,15 @@ There is currently not possible to add meshes to ETABS through the API. Pushing 
 ### Material
 Note that ETABS_Toolkit will try to use pre-existing materials if name of the assigned material matches the name of a material in ETABS. 
 
-Missing properties:
-- DryDensity
-- CompressiveYieldStrength
-- TensileYieldStrength
-- StrainAtYield
+If numerical values of the material is out of bounds of what ETABS deems reasonable for the material type, a default ETABS value will be used instead. For example to high/low values of YoungsModulus, PoissonsRatio and ThermalExpansionCooeficient.
+
+Design properties are no pushed across. These are:
+**Steel**
+- YeildStress
+- UltimateStress
+**Concrete**
+- CubeStrength
+- CylinderStrength
 
 ### Section Properties
 Missing properties:
