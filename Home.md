@@ -1,4 +1,15 @@
-The ETABS_Toolkit contains methods for Pushing and pulling various BHoM Objects to CSI ETABS. The toolkit is built and tested for ETABS 2016.0.2. and 2017
+The ETABS_Toolkit contains methods for Pushing and pulling various BHoM Objects to CSI ETABS.
+
+## Multiple ETABS versions in the same Toolkit
+The ETABS_Toolkit is built and tested for ETABS 2016.0.2 and 2017, but it can also target 2018, although it is not tested with that.
+
+This means that you can build different versions of the Toolkit depending on the ETABS API assembly you want to target.
+
+For this, we provide different _Build Configurations_ for the Visual Studio solution. You can switch them by selecting them here:
+<img src="https://user-images.githubusercontent.com/6352844/78664618-4c7ad000-78cc-11ea-853f-2a31f93445ac.png" width=500>
+
+Please have a look at the following guide to know how to setup additional versions of the software:
+https://github.com/BHoM/documentation/wiki/Toolkits-targeting-multiple-versions-of-the-same-software
 
 ## General information
 
