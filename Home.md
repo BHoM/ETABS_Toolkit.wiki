@@ -9,7 +9,7 @@ For this, we provide different _Build Configurations_ for the Visual Studio solu
 
 <img src="https://user-images.githubusercontent.com/6352844/78664618-4c7ad000-78cc-11ea-853f-2a31f93445ac.png" width=500>
 
-Please have a look at the following guide to know how to setup additional versions of the software:
+Please have a look at the following guide to know **how to add support for more versions of the ETABS**:
 https://github.com/BHoM/documentation/wiki/Toolkits-targeting-multiple-versions-of-the-same-software
 
 ## General information
