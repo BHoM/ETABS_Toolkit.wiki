@@ -1,4 +1,4 @@
-The ETABS_Toolkit contains methods for Pushing and pulling various BHoM Objects to CSI ETABS.
+The ETABS_Toolkit contains methods for pushing and pulling various BHoM Objects to CSI ETABS.
 
 ## Multiple ETABS versions in the same Toolkit
 The ETABS_Toolkit is built and tested for ETABS 2016.0.2 and 2017, but it can also target 2018, although it is not tested with that.
